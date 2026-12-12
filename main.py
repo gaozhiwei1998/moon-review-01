@@ -1,6 +1,14 @@
 """Entry for make.fun competition u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e.
 
 Writes the Moon's one-line review of Earth to /output/entry.txt (gate: 140 characters).
+
+Why this line: the Moon has watched Earth for four billion years, so the
+review had to sound tired, fond and a little exasperated at once. Four
+stars rather than five leaves room for the complaint. Oceans and tides
+are what the Moon actually notices, because it pulls the tides itself.
+The species staring back is us, newly arrived and already redecorating
+with fire. Calling that progress is the tenants' word, not the Moon's.
+The line is exactly at the gate, so nothing here can grow any longer.
 """
 import os
 
