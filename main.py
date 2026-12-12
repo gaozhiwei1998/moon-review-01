@@ -1,0 +1,30 @@
+"""Entry for make.fun competition u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e.
+
+Writes the Moon's one-line review of Earth to /output/entry.txt (gate: 140 characters).
+"""
+import os
+
+LINE = "Four stars: gorgeous oceans, reliable tides, one species staring back — but the tenants keep redecorating with fire and calling it progress."
+
+
+def write_entry(line, out_dir):
+    """Validate the entry line and write it to entry.txt, returning its path."""
+    text = line.strip()
+    if not text:
+        raise ValueError("entry line is empty")
+    if len(text) > 140:
+        raise ValueError("entry line is over the 140-character gate")
+    os.makedirs(out_dir, exist_ok=True)
+    path = os.path.join(out_dir, "entry.txt")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text)
+    return path
+
+
+def main():
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    write_entry(LINE, out_dir)
+
+
+if __name__ == "__main__":
+    main()
