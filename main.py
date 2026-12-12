@@ -9,6 +9,11 @@ are what the Moon actually notices, because it pulls the tides itself.
 The species staring back is us, newly arrived and already redecorating
 with fire. Calling that progress is the tenants' word, not the Moon's.
 The line is exactly at the gate, so nothing here can grow any longer.
+A landlord who has seen continents drift would not write poetry about
+one noisy century; the understatement is the joke. The review stays
+kind, because the Moon keeps showing up every night anyway. It also
+keeps the receipt, the way old neighbours do. Five stars would have
+been a lie, and three would have been a grudge.
 """
 import os
 
